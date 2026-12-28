@@ -70,3 +70,7 @@ Per una **scansione rapida giornaliera** attiva **Impostazioni → Scansioni pia
 Shield non invia file o risultati di scansione a Uscorp Tech. Defender e i provider AMSI seguono le proprie impostazioni per i servizi cloud. Il registro conserva sul PC fino a 50 riepiloghi senza nomi e percorsi dei file. Puoi usare **Cronologia → Cancella registro** e disabilitare i salvataggi da **Impostazioni → Dati e privacy**. Archivia separatamente gli avvisi già salvati in **Sicurezza**.
 
 Per rimuovere Shield, scegli **Esci** dal menu dell’icona e poi apri **Impostazioni di Windows → App → Shield → Disinstalla**. Il programma rimuove i propri collegamenti, l’avvio automatico e l’attività pianificata. Se vuoi eliminare il profilo, il registro, le firme e il motore facoltativo, dopo la disinstallazione elimina solo la cartella `%LOCALAPPDATA%\Uscorp\Shield`.
+
+## Lingua e destinazione
+
+Dalla versione 1.1.0 scegli la lingua nella prima schermata e la cartella di installazione prima di procedere. Le quindici lingue sono già incluse. Puoi cambiare lingua dalla pagina Impostazioni di Shield.
