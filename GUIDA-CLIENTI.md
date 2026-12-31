@@ -1,5 +1,11 @@
 # Shield 1.0.5 per Windows
 
+## Windows su Snapdragon e ARM64
+
+Su Windows 11 ARM64 scegli **Shield-Setup-1.2.0-arm64.exe**. Il programma, WebView2Loader e il motore ClamAV sono ARM64 nativi. Sono necessari .NET Framework 4.8.1 e Microsoft Edge WebView2 Runtime. Su Intel e AMD usa il pacchetto x64. I due pacchetti mantengono le stesse funzioni, lingue e preferenze personali.
+
+Per passare dalla versione x64 già installata su un PC Snapdragon, attendi il termine delle scansioni, scegli **Esci** dall'icona accanto all'orologio e avvia il nuovo setup ARM64. Il setup aggiorna la cartella di installazione e conserva le preferenze e le firme. Il motore ARM64 viene scaricato all'attivazione, in una cartella separata dal motore precedente.
+
 Shield di Uscorp Tech permette di verificare un download, avviare scansioni e controllare lo stato della protezione del PC. È gratuito e funziona senza account.
 
 **Tieni attivo Microsoft Defender o l’antivirus che già protegge il PC.** Shield mostra il provider riconosciuto da Windows e gli lascia la protezione in tempo reale e la quarantena.
